@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hardware-learning/02 - CentralProcessingUnit(CPu)/05 - Clock Speed.md.md",
+                "file": "Hardware-learning/02 - CentralProcessingUnit(CPu)/03 - Cores & Threads.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05 - Clock Speed.md"
+              "title": "03 - Cores & Threads.md"
             }
           }
         ]
@@ -185,6 +185,7 @@
   },
   "active": "7a6fc548b95d37bf",
   "lastOpenFiles": [
+    "Hardware-learning/02 - CentralProcessingUnit(CPu)/05 - Clock Speed.md.md",
     "Hardware-learning/02 - CentralProcessingUnit(CPu)/02 - Architecture.md.md",
     "Hardware-learning/01 - Motherboard/03 - Chipset.md.md",
     "Hardware-learning/02 - CentralProcessingUnit(CPu)/01 - Overview.md.md",
@@ -210,7 +211,6 @@
     "Hardware-learning/12 - Input & Output Devices/07 - Webcam.md.md",
     "Hardware-learning/12 - Input & Output Devices/06 - Microphone.md.md",
     "Hardware-learning/12 - Input & Output Devices/05 - Speakers.md.md",
-    "Hardware-learning/12 - Input & Output Devices/04 - Monitor.md.md",
     "Hardware-learning/02 - CentralProcessingUnit(CPu)",
     "Hardware-learning/01 - Motherboard",
     "Command",
