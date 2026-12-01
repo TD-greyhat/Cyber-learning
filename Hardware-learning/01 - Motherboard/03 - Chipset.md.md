@@ -1,5 +1,5 @@
 -  What is a chipset?
-   The chipset one or some controllerchip on the motherboard, that help
+   The chipset one or some controller chip on the motherboard, that help
    the CPU-communicating  the other  hardwares, that has no direct contact with.
 
    The chipset is a traffic controller,
@@ -48,4 +48,4 @@
 
 - Important comment
 		The chipset controlling and broadcasts the communications. 
-		The OS, and the CPU is also part of what kind of operations is happening.
+	The OS, and the CPU is also part of what kind of operations is happening.

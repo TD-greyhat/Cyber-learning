@@ -1,11 +1,11 @@
--  CPU(CentralProcessingUnit) 
+-  CPU(Central Processing Unit) 
 	- executes program instructions 
 	- counting
 	- making decisions
 	- move datas
 
 -  Whats the part of the CPU?
-	- ALU(Arithmetic Logi Unit)
+	- ALU(Arithmetic Logic Unit)
 	- Control Unit
 	- Registers
 	- Cache

@@ -1,6 +1,6 @@
 ##What is Motherboard
 
-- The motherboard(mainboard,system board, logic board)is the central printed circuit board of the computer (printed circuit board - PCB)
+- The motherboard(mainboard, system board, logic board) is the central printed circuit board of the computer (printed circuit board - PCB)
 
 - All the important hardwares connect direct to the motherboard
 	- CPU - making decisions
@@ -8,21 +8,21 @@
 	- GPU - graphic stuffs
 	- SSD/HDD - the archive
 	- PSU - power tool
-	- Network controller
+		- Network controller
 	- USB tools
 	
 - Main tasks:
 	- Connect the hardwares
-	 All the data someway flows through on the motherboard.
-	 SSD -> <span style="color:rgb(0, 112, 192)">Motherboard </span>-> CPU -> RAM
+		 All the data someway flows through on the motherboard.
+		 SSD -> <span style="color:rgb(0, 112, 192)">Motherboard </span>-> CPU -> RAM
 	- Ensuring communication
-	 The motherboard include the <span style="color:rgb(255, 192, 0)">traces </span>where the hardwares communicating through.
-     (thin copper wires)
+		 The motherboard include the <span style="color:rgb(255, 192, 0)">traces </span>where the hardwares communicating through.
+	     (thin copper wires)
     - Distribute the electric current
-	 The PSU - just giving the energy
-		but the mainboard handling wich hardware get energy when and how much.
+		 The PSU - just giving the energy
+	    	but the mainboard handling wich hardware get energy when and how much.
 	- Launching(Boot)
-	 Power Button -> <span style="color:rgb(0, 112, 192)">Motherboard </span>-> BIOS / UEFI -> CPU -> RAM test -> searching SSD -> OS 
+		 Power Button -> <span style="color:rgb(0, 112, 192)">Motherboard </span>-> BIOS / UEFI -> CPU -> RAM test -> searching SSD -> OS 
 	 -  Expandability
 		The motherboard ensures the connectors,
 		- PCIe

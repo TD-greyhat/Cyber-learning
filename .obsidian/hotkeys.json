@@ -25,5 +25,13 @@
       ],
       "key": "E"
     }
+  ],
+  "file-explorer:open": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "`"
+    }
   ]
 }

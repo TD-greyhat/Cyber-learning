@@ -14,10 +14,10 @@ The CPU socket is on the motherboard, this is where we put the CPU.
 		- control signals
 
 - Diversity of CPU compatibility
-	- different psihyc
+	- different psihycs
 	- different amount of pins
 	- different pin allocation
-	- different electrical requeriments
+	- different electrical requirements
 
 - Socket types
 	- LGA(Land Grid Array)

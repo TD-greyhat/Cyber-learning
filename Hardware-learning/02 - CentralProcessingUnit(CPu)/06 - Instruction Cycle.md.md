@@ -18,7 +18,7 @@ Do it biilion times /sec
 		ALU -> Register or cache, later if its necessary RAM
 
 -  Linux view
-	The Linux just start a program, didnt run it directly,
+	The Linux just start a program, didn't run it directly,
 	the CPU who executes the program instructions.
 	The kernel just organize which program should go next for the CPU.
 

@@ -1,4 +1,4 @@
-##Git working line
+Git working line
 
 - File amendment ->
 - <span style="color:rgb(0, 176, 240)">Working directory</span> -> 

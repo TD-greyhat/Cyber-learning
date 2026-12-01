@@ -23,7 +23,7 @@
 - What are they doing together?
 	for example:. open a picture
 	-  The SSD reads in the data
-	-  The motherboard forwar the data
+	-  The motherboard forward the data
 	-  The CPU process 
 	-  The RAM store it temporary
 	-  The GPU outlines it
