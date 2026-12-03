@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tool learning/Git/GitMechanics.md",
+                "file": "Hardware-learning/03 -  RandomAccessMemory(RAM)/02 - Memory Architecture.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GitMechanics"
+              "title": "02 - Memory Architecture.md"
             }
           }
         ]
@@ -191,6 +191,13 @@
   "active": "7a6fc548b95d37bf",
   "lastOpenFiles": [
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/01 - Overview.md.md",
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/02 - Memory Architecture.md.md",
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/15 - Memory Layout.md.md",
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/14 - Virtual Memory.md.md",
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/13 - Memory Addressing.md.md",
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/06 - Timings.md.md",
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/13 - Memory Addressing.md",
+    "Untitled",
     "Tool learning/Git/GitMechanics.md",
     "Tool learning/Command/CommandMechanicsExplanation(GIT).md",
     "Hardware-learning/02 - CentralProcessingUnit(CPu)/12 - Commands.md.md",
@@ -210,12 +217,6 @@
     "Hardware-learning/01 - Motherboard/09 - BIOS & UEFI.md.md",
     "Hardware-learning/01 - Motherboard/08 - Power Delivery.md.md",
     "Hardware-learning/01 - Motherboard/07 - Storage Interfaces.md.md",
-    "Hardware-learning/01 - Motherboard/06 - Expansion Slots.md.md",
-    "Hardware-learning/01 - Motherboard/05 - Memory Slots.md.md",
-    "Hardware-learning/01 - Motherboard/04 - CPU Socket.md.md",
-    "Hardware-learning/01 - Motherboard/03 - Chipset.md.md",
-    "Hardware-learning/01 - Motherboard/02 - Components.md.md",
-    "Hardware-learning/03 -  RandomAccessMemory(RAM)/02 - Memory Architecture.md.md",
     "Hardware-learning/02 - CentralProcessingUnit(CPu)",
     "Hardware-learning/01 - Motherboard",
     "Tool learning/Command",
@@ -224,7 +225,6 @@
     "Tool learning/Git",
     "Tool learning",
     "Hardware-learning/07 - Cooling",
-    "Hardware-learning/11 - Firmware",
-    "Hardware-learning/08 - Network Hardware"
+    "Hardware-learning/11 - Firmware"
   ]
 }

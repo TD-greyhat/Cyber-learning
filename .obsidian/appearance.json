@@ -1,5 +1,6 @@
 {
   "accentColor": "#f55cad",
   "cssTheme": "GitHub Theme",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true
 }

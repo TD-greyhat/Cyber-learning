@@ -1,4 +1,3 @@
-	# RAM – Overview
 
 ## Definition
 
