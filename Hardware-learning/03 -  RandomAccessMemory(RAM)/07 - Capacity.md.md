@@ -82,11 +82,11 @@ Maximum supported memory depends on:
 
 ## CPU Cache vs. Page Cache
 
-|CPU Cache|Page Cache|
-|---|---|
-|Located in CPU|Located in RAM|
-|Primarily hardware-managed|Kernel-managed|
-|Accelerates memory access|Accelerates file access|
+| CPU Cache                  | Page Cache              |
+| -------------------------- | ----------------------- |
+| Located in CPU             | Located in RAM          |
+| Primarily hardware-managed | Kernel-managed          |
+| Accelerates memory access  | Accelerates file access |
 
 ## Memory Pressure
 
@@ -118,7 +118,7 @@ Possible kernel responses:
 
 Excessive movement of memory pages between RAM and swap.
 
-Symptoms:
+	Sym ptoms:
 
 - Reduced application responsiveness.
     
@@ -140,7 +140,7 @@ Out of Memory Killer.
 - Selects and terminates processes to release memory.
     
 - Process selection depends on memory usage and OOM scoring.
-    
+     
 - Events may be recorded in kernel logs.
     
 

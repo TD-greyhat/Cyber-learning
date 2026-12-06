@@ -62,7 +62,7 @@ When available memory becomes insufficient:
 - Memory pages may be moved to swap.
     
 - System performance may decrease.
-    
+
 - The OOM Killer may terminate processes.
     
 **Thrashing:** Excessive paging activity that significantly reduces system performance.
@@ -81,8 +81,7 @@ RAM may contain sensitive information:
     
 - User data
     
-
-Related security concepts:
+## Related security concepts:
 
 - Buffer Overflow
     
