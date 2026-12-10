@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hardware-learning/03 -  RandomAccessMemory(RAM)/15 - Memory Layout.md",
+                "file": "Hardware-learning/03 -  RandomAccessMemory(RAM)/09 - Linux.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "15 - Memory Layout"
+              "title": "09 - Linux.md"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "7a6fc548b95d37bf",
   "lastOpenFiles": [
+    "Hardware-learning/03 -  RandomAccessMemory(RAM)/15 - Memory Layout.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/14 - Virtual Memory.md.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/13 - Memory Addressing.md.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/12 - Commands.md.md",
@@ -198,7 +199,6 @@
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/09 - Linux.md.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/10 - Security.md.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/11 - Troubleshooting.md.md",
-    "Hardware-learning/03 -  RandomAccessMemory(RAM)/15 - Memory Layout.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/06 - Timings.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/05 - Channels.md.md",
     "Hardware-learning/03 -  RandomAccessMemory(RAM)/04 - ECC.md",
